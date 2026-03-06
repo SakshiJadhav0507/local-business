@@ -1,0 +1,504 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{text-align:center;background:#fff}
+header{display:flex;justify-content:space-between;padding:20px;background:#ad1457;color:#fff}
+nav a{color:white;margin:0 10px;text-decoration:none}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f6;
+  margin: 0;
+}
+
+/* Header */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.top-header h1 {
+  color: #720026;
+}
+
+.top-header nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.top-header nav a.active,
+.top-header nav a:hover {
+  color: #b5179e;
+}
+
+/* Hero */
+.hero {
+  height: 85vh;
+  background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+}
+
+.hero-overlay h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons .btn {
+  margin-right: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.primary {
+  background: #b5179e;
+  color: white;
+}
+
+.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+/* Features */
+.features {
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.features h3 {
+  font-size: 32px;
+  color: #720026;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.feature-card i {
+  font-size: 40px;
+  color: #b5179e;
+  margin-bottom: 15px;
+}
+
+/* Offers */
+.offers-preview {
+  background: #fff0f6;
+  padding: 60px;
+  text-align: center;
+}
+
+.offers-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.offers-grid div {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+.logo i {
+  color: #ff5fa2;
+  margin-right: 8px;
+}
+
+
+/* CTA */
+.cta {
+  background: linear-gradient(135deg, #b5179e, #720026);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  margin-top: 40px;
+  color: #720026;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Cards layout */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card design */
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Card text */
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  margin: 10px 0;
+  color: #b5179e;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #720026;
+}
+
+.contact-section {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-info {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+  color: #b5179e;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.contact-info i {
+  color: #b5179e;
+  margin-right: 10px;
+}
+
+.contact-form-box {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-form-box h3 {
+  color: #720026;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 100px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #b5179e, #720026);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.whatsapp {
+  display: inline-block;
+  margin-top: 20px;
+  background: #25d366;
+  text-decoration: none;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  color: #720026;
+}
+.results-section, .offers-section {
+  padding: 60px;
+  background: #fff0f6;
+}
+
+.page-title {
+  text-align: center;
+  color: #720026;
+  margin-bottom: 40px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.result-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.result-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.result-card:hover img {
+  transform: scale(1.1);
+}
+
+.tag {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+}
+
+.before { background: #b5179e; }
+.after { background: #25d366; }
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.offer-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  transition: transform 0.4s;
+}
+
+.offer-card:hover {
+  transform: translateY(-8px);
+}
+
+.offer-card i {
+  font-size: 40px;
+  color: #b5179e;
+  margin-bottom: 15px;
+}
+
+.offer-card span {
+  display: inline-block;
+  margin-top: 10px;
+  background: #720026;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.footer {
+  background: white;
+  color: #720026;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  display: flex;
+  gap: 30px;
+  padding: 30px 50px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-content h2 {
+  color: #720026;
+}
+
+.about-content p {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* HIGHLIGHTS */
+.about-highlights {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.highlight-box {
+  background: white;
+  padding: 12px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.highlight-box i {
+  font-size: 22px;
+  color: #b5179e;
+  margin-bottom: 6px;
+}
+
+/* IMAGE */
+.about-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* TRUST SECTION */
+.trust-section {
+  background: #fff0f6;
+  padding: 30px 50px;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.trust-card {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.trust-card i {
+  font-size: 30px;
+  color: #b5179e;
+  margin-bottom: 8px;
+}
+
+/* TEAM SECTION */
+.team-section {
+  padding: 30px 50px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.team-card {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.team-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
